@@ -3,6 +3,7 @@ import postframeImg from "./assets/postframe.png";
 import cvbuilderImg from "./assets/cvbuilder.png";
 import playpalImg from "./assets/playpal.png";
 import restaurantImg from "./assets/restaurant.png";
+import artisanImg from "./assets/artisan.png";
 
 export const profile = {
   name: "Busari Roqeeb",
@@ -29,14 +30,31 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "Artisan CRM",
+    description:
+      "A CRM platform built for tailoring businesses to manage customers, orders, measurements, payments, team members, and business operations. Features multi-tenant architecture, role-based access control, subscription management, and Google Drive integration.",
+    image: artisanImg,
+    year: "2026",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "ASP.NET Core",
+      "EF Core",
+      "PostgreSQL",
+      "JWT",
+    ],
+    demo: "https://artisan.callerstudios.org",
+  },
+  {
     title: "CoBuild",
     description:
       "A collaborative learning platform with real-world users, combining a React frontend with Node.js, Express, and Firestore backend services.",
     image: cobuildImg,
     year: "2025",
     tags: ["React", "TypeScript", "Node.js", "Express", "Firestore"],
-    demo: "https://cobuild.cv/",
+    demo: "https://cobuild.callerstudios.org/",
   },
+
   {
     title: "Postframe",
     description:
